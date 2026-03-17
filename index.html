@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>marketplace</title>
+    <!-- =================  the font of Rubik ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- ================= font awsome cdn link ===================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- ==================== Link Swiper's CSS ===================-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- ==================== fille of css style =================== -->
+     <link rel="stylesheet" href="css/style.css">
+
+
+</head>
+<body>
+    
+    <!-- !!!!!!!!!!!!!!!!!! Header starat !!!!!!!!!!!!!!!!!!!!! -->
+     <header>
+        <div class="continer  header_continer ">
+            <div class="header_top">
+                <div class="headr_logo">
+                    <img src="imges/logo-black.png" alt="">
+                </div>
+
+                <!-- -------------- -->
+
+                 <div class="header_search">
+                    <form action="">
+                        <input type="search" placeholder="Search for any product">
+                        <button type="submit" class="button">
+                            Search
+                        </button>
+
+                    </form>
+                 </div>
+
+                <!-- -------------- -->
+
+                 <div class="header_cart">
+                    <div class="header_number_of_product">
+                      
+                        <i class="fas fa-shopping-basket" onclick="open_cart()"></i>
+                        
+                        <span class="numofproductsout">
+                            0
+                        </span>
+                    </div>
+                    <!-- ------- -->
+                     <div class="header_total_price">
+                        <p>
+                            My cart  
+                        </p>
+                        <span >
+                             <span class="totalpriceheader">
+                                0
+                             </span> $
+                        </span>
+                     </div>
+
+
+                 </div>
+
+            </div>
+            <!-- ------------------------------------------------------- -->
+             <div class="header_button">
+                <i class="fas fa-bars" onclick="openlist()"></i>
+                <nav id="navlinks" >
+                    <ul>
+                        <img src="imges/logo-black.png" alt="">
+                        <i class="fas fa-times-circle " onclick="closelist ()"></i>
+                        <li>
+                            <a href="#" class="active_link">
+                                Home
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                All Products
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                Abot Us
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                Contact 
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="header_user_acount">
+                    <p class="button">
+                        Login 
+                        <i class="fas fa-sign-in-alt"></i>  
+                    </p>
+                    <p class="button">
+                        Sign Up 
+                        <i class="fas fa-user-plus"></i> 
+                    </p>
+                </div>
+             </div>
+        </div>
+     </header>
+
+     <!-- !!!!!!!!!!!!!!!!!!!!!! Cart Section stsrt !!!!!!!!!!!!!!!!!!!! -->
+      <section class="cart ">
+        <div class="continer  cart_continer">
+            <div class="cart_top">
+                <p>
+                    My cart <span>
+                        (<span class="numofproductin">0</span> item in cart)
+                    </span>
+                </p>
+                <i class="fas fa-times-circle " onclick="close_cart()"></i>
+            </div>
+            <!-- ----------------------------- -->
+            <div class="cart_body">
+               
+             <div class="body_cart_continer">
+               
+               
+             </div>
+
+                   <!-- ----------------------------- -->
+            <div class="cart_bottom">
+                <div class="cart_subtotal">
+                    <p class="cart_subtotal_title">
+                        Catr subtotal
+                    </p>
+                    <p>
+                        <p class="totalpriceincart">0</p>$
+                    </p>
+                </div>
+                <div class="cart_buttoms">
+                    <button class="button cart_button_one">
+                        PROCED TO CHECK OUT
+                    </button>
+                    <button class="button cart_button_tow">
+                        SHOP MORE
+                    </button>
+                </div>
+            </div>
+            </div>
+         
+        </div>
+      </section>
+
+
+      <!-- !!!!!!!!!!!!!!!!!!!!!!!! Main start !!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+       <main>
+        <div class="main_continer continer">
+            <div class="main_side_bar">
+                <div class="slide_bar_item">
+                    <h3>
+                        <i class="fas fa-bars"></i>  Shop by derparment
+                    </h3>
+                </div>
+                <div class="slide_bar_item">
+                   <a href="">All Categories
+                </a>
+                </div>
+                <div class="slide_bar_item">
+                   <a href="">Best Seller Products
+                </a>
+                </div>
+                <div class="slide_bar_item">
+                   <a href="">New Arrivals
+                </a>
+                </div>
+                <div class="slide_bar_item">
+                   <a href="">Top 10 Offers
+                </a>
+                </div>
+                <div class="slide_bar_item">
+                   <a href="">Phones & Tablet
+                </a>
+                </div>
+                <div class="slide_bar_item">
+                   <a href="">Electronics & Digita
+                </a>
+                </div>
+                <div class="slide_bar_item">
+                   <a href="">Fashion & Clothings
+                </a>
+                </div>
+                <div class="slide_bar_item">
+                   <a href="">Jewelry & Watches
+                </a>
+                </div>
+                <div class="slide_bar_item">
+                   <a href="">TV & Audio
+                </a>
+                </div>
+            </div>
+            <div class="main_slider">
+                <div class="slide-swp mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide  newswiperslide"><img src="imges/slider-01.jpg" alt=""></div>
+                        <div class="swiper-slide newswiperslide"><img src="imges/slider-02.jpg" alt=""></div>
+                        <div class="swiper-slide newswiperslide"><img src="imges/slider-03.jpg" alt=""></div>
+        
+                    </div>
+                <div class="swiper-pagination  mainpagtation"></div>
+                </div>
+            </div>
+        </div>
+       </main>
+
+
+       <!-- !!!!!!!!!!!!!!!!!!!! Features section start !!!!!!!!!!!!!! -->
+       <section class="features">
+            <div class="features_continer continer">
+                <div class="features_top">
+                    <div class="features_top_iteam">
+                        <img src="imges/features1.png" alt="">
+                        <div class="features_top_iteam_text">
+                            <h3>
+                                 ipsum dolor .
+                            </h3>
+                            <p>
+                                  sit amet, consectetur  elit. Sequi
+                            </p>
+                        </div>
+                    </div>
+                    <div class="features_top_iteam">
+                        <img src="imges/features2.png" alt="">
+                        <div class="features_top_iteam_text">
+                            <h3>
+                                Lorem sit.
+                            </h3>
+                            <p>
+                                 ipsum consectetur adipisicing elit. 
+                            </p>
+                        </div>
+                    </div>
+                    <div class="features_top_iteam">
+                        <img src="imges/features3.png" alt="">
+                        <div class="features_top_iteam_text">
+                            <h3>
+                                 ipsum  sit.
+                            </h3>
+                            <p>
+                                consectetur adipisicing elit. quam?
+                            </p>
+                        </div>
+                    </div>
+                    <div class="features_top_iteam">
+                        <img src="imges/features4.png" alt="">
+                        <div class="features_top_iteam_text">
+                            <h3>
+                                Lorem  dolor .
+                            </h3>
+                            <p>
+                                 ipsum  adipisicing elit. Sequi, quam?
+                            </p>
+                        </div>
+                    </div>
+                    <div class="features_top_iteam">
+                        <img src="imges/features5.png" alt="">
+                        <div class="features_top_iteam_text">
+                            <h3>
+                                 ipsum dolor .
+                            </h3>
+                            <p>
+                                 ipsum dolor sit  Sequi, quam?
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- --------------------------------------- -->
+                 <div class="features_body">
+                    <div class="feature_body_iteam">
+                        <a href=""></a>
+                        <img src="imges/banner/banner-2.jpg" alt="">
+                        <div class="features_glace_layer">
+
+                        </div>
+                    </div>
+                    <div class="feature_body_iteam">
+                        <a href="#"></a>
+                        <img src="imges/banner/banner-3.jpg" alt="">
+                        <div class="features_glace_layer">
+
+                        </div>
+                    </div>
+                    <div class="feature_body_iteam">
+                        <a href=""></a>
+                        <img src="imges/banner/banner-1.jpg" alt="">
+                        <div class="features_glace_layer">
+
+                        </div>
+                    </div>
+                 </div>
+            </div>
+       </section>
+       
+       <!-- !!!!!!!!!!!!!!!!!!!!!!!!!!! product section start !!!!!!!!!!!!!!!!!!!!!!!!!! -->
+        <section class="product ">
+            <div class="product_continer continer">
+                <div class="product_title">
+                    <h2>
+                        on sale
+                        <p>
+                            product
+                        </p>
+                    </h2>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                  
+                </div>
+                <!-- ------------------------------------------------------- -->
+                 <div class="product_body myproduct">
+                   <div class="swiper-wrapper  parentofproducts">
+                 
+                   </div>
+                 </div>
+            </div>
+        </section>
+
+        <!-- !!!!!!!!!!!!!!!!!!!!!!!!!! all our product section !!!!!!!!!!!!!!!!!!!!!!! -->
+         <section class="all_our_product">
+           <div class="all_our_product_continer continer">
+            <div class="allproudct_baner">
+                <div class="features_body">
+                    <div class="feature_body_iteam">
+                        <a href=""></a>
+                        <img src="imges/banner/banner-4.jpg" alt="">
+                        <div class="features_glace_layer">
+
+                        </div>
+                    </div>
+                    <div class="feature_body_iteam">
+                        <a href="#"></a>
+                        <img src="imges/banner/banner-5.jpg" alt="">
+                        <div class="features_glace_layer">
+
+                        </div>
+                    </div>
+                  
+                 </div>
+            </div>
+            <div class="allproduct">
+                <div class="product_title">
+                    <h2>
+                        on sale
+                        <p>
+                            product
+                        </p>
+                    </h2>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-button-prev"></div>
+                  
+                </div>
+               <div class="allproduct_continer">
+                <div class="allproduct_sidebar">
+                    <img src="imges/banner/banner-sm-1.jpg" alt="">
+                </div>
+                <div class="allproduct_body">
+                    <div class="product_body myallproduct">
+                        <div class="swiper-wrapper  parentofproducts">
+                      
+                        </div>
+                      </div>
+                </div>
+               </div>
+            </div>
+           </div>
+         </section>
+
+        <!-- !!!!!!!!!!!!!!!!!!!!!!!!!! all our product section part2 !!!!!!!!!!!!!!!!!!!!!!! -->
+         <section class="all_our_product2">
+            <div class="allproudct_2_continer  continer">
+                <div class="allproduct">
+                    <div class="product_title">
+                        <h2>
+                            on sale
+                            <p>
+                                product
+                            </p>
+                        </h2>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-button-prev"></div>
+                      
+                    </div>
+                   <div class="allproduct_continer">
+                   
+                    <div class="allproduct_body">
+                        <div class="product_body myallproduct2">
+                            <div class="swiper-wrapper  parentofproducts">
+                          
+                            </div>
+                          </div>
+                    </div>
+                    <div class="allproduct_sidebar">
+                        <img src="imges/banner/banner-sm-2.jpg" alt="">
+                    </div>
+                   </div>
+                </div>
+            </div>
+         </section>
+        <!-- !!!!!!!!!!!!!!!!!!!!!!!!!! news_leter section  !!!!!!!!!!!!!!!!!!!!!!! -->
+         <section class="news_leter">
+            <div class="news_leter_continer continer">
+                <div class="news_leter_bunners">
+                <!-- --------I have this code from features section copy pist  but changed the imges -------- -->
+                 <div class="features_body">
+                    <div class="feature_body_iteam">
+                        <a href=""></a>
+                        <img src="imges/banner/banner-6.jpg" alt="">
+                        <div class="features_glace_layer">
+
+                        </div>
+                    </div>
+                    <div class="feature_body_iteam">
+                        <a href="#"></a>
+                        <img src="imges/banner/banner-7.jpg" alt="">
+                        <div class="features_glace_layer">
+
+                        </div>
+                    </div>
+                    <div class="feature_body_iteam">
+                        <a href=""></a>
+                        <img src="imges/banner/banner-8.jpg" alt="">
+                        <div class="features_glace_layer">
+
+                        </div>
+                    </div>
+                 </div>
+                </div>
+                <!-- <div class="news_leter_form_continer">
+                    <div class="news_letet_text">
+                        <div class="newsleter_text_img">
+                            <img src="imges/icon_email.png" alt="">
+                        </div>
+                        <div class="newsleter_text_text">
+                            <h3>
+                                Sign Up To Newsletter
+                            </h3>
+                            <p>
+                                Get email updates about our latest shop...and receive
+
+                            </p>
+                            <p class="newsleterp">
+                                $30 Coupon For First Shopping
+                            </p>
+
+                        </div>
+                    </div>
+                    <div class="header_search news_leter_continer_form ">
+                        <form action="" class="news_leter_form">
+                            <input type="email" placeholder="Enter your email "class="news_leter_form_input">
+                            <button type="submit" class="button">
+                                Subscribe
+                            </button>
+    
+                        </form>
+                     </div>
+                </div> -->
+            </div>
+         </section>
+         <!-- !!!!!!!!!!!!!!!!! back to top !!!!!!!!!!!!!!!!!!!!!! -->
+        <section class="back_top">
+            <p>
+                Back to top
+            </p>
+        </section>
+        <!-- !!!!!!!!!!!!!!!!!!!! footer start !!!!!!!!!!!!!!!!!!!!!!!!! -->
+        <footer>
+            <div class="footer_continer continer">
+                <div class="footer_contint">
+                    <div class="footer_hotnumber">
+                        <img src="imges/logo-white.png" alt="">
+                        <h4 class="hot_number">
+                            <i class="fa-solid fa-headset"></i>
+                            <div class="hotline_text">
+                                <h4>
+                                    Hotline free 24/7
+                                </h4>
+                                <h4>
+                                    01234567891
+                                </h4>
+                            </div>
+                        </h4>
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione, laudantium.
+                        </p>
+                    </div>
+                    <div class="footer_links">
+                       <h4>
+                          ligendieligendi
+                       </h4> 
+                       <ul>
+                        <li>
+                            <p>
+                                 sit  consectetur  
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                  amet  adipisicing 
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                  amet  adipisicing 
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                 sit  consectetur  
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                   consectetur  
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                   consectetur adipisicing 
+                            </p>
+                        </li>
+                       </ul>
+                    </div>
+                    <div class="footer_links">
+                       <h4>
+                        consectetur
+                       </h4> 
+                       <ul>
+                        <li>
+                            <p>
+                                 sit  consectetur  
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                  amet  adipisicing 
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                  amet  adipisicing 
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                 sit  consectetur  
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                   consectetur  
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                   consectetur adipisicing 
+                            </p>
+                        </li>
+                       </ul>
+                    </div>
+                    <div class="footer_links">
+                       <h4>
+                          eligendieligendi
+                       </h4> 
+                       <ul>
+                        <li>
+                            <p>
+                                 sit  consectetur  
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                  amet  adipisicing 
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                  amet  adipisicing 
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                 sit  consectetur  
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                   consectetur  
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                   consectetur adipisicing 
+                            </p>
+                        </li>
+                       </ul>
+                    </div>
+                </div>
+               <div class="footer_copy">
+                    <p>
+                        All copy  &copy rights saved to eslam shaban 
+                    </p>
+               </div>
+            </div>
+        </footer>
+
+
+    <!-- =================== home_page javascribt fille ================ -->
+    <script src="js/scribt.js"></script>
+     <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- ====================== Initialize Swiper ===================== -->
+  <script src="js/swipper.js"></script>
+</body>
+</html>
